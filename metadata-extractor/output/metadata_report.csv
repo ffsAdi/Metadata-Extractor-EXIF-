@@ -1,0 +1,4 @@
+file_name,format,width,height,file_size_kb,has_exif,camera_make,camera_model,date_taken,latitude,longitude
+no_exif_photo.jpg,JPEG,400,300,2.47,False,,,,,
+street_photo.jpg,JPEG,1024,768,13.02,True,Apple,iPhone 15 Pro,2026:05:02 18:47:09,28.6139,77.209
+vacation_photo.jpg,JPEG,800,600,8.44,True,Canon,Canon EOS R6,2026:03:15 10:24:31,27.1751,78.0421

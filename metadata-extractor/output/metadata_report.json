@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-07-04T19:40:33.534278",
+  "total_images": 3,
+  "images": [
+    {
+      "file_info": {
+        "file_name": "no_exif_photo.jpg",
+        "file_size_bytes": 2527,
+        "file_size_kb": 2.47,
+        "format": "JPEG",
+        "mode": "RGB",
+        "width": 400,
+        "height": 300,
+        "megapixels": 0.12
+      },
+      "exif": {},
+      "has_exif": false
+    },
+    {
+      "file_info": {
+        "file_name": "street_photo.jpg",
+        "file_size_bytes": 13333,
+        "file_size_kb": 13.02,
+        "format": "JPEG",
+        "mode": "RGB",
+        "width": 1024,
+        "height": 768,
+        "megapixels": 0.79
+      },
+      "exif": {
+        "ExifOffset": 185,
+        "Make": "Apple",
+        "Model": "iPhone 15 Pro",
+        "Software": "SimpleMetadataExtractor Demo Generator",
+        "Orientation": 1,
+        "XResolution": 72,
+        "YResolution": 72,
+        "DateTimeOriginal": "2026:05:02 18:47:09",
+        "LensModel": "Apple Standard Lens 24-70mm",
+        "ISOSpeedRatings": 400,
+        "ExposureTime": "1/120",
+        "FNumber": "f/1.8",
+        "GPSCoordinates": {
+          "latitude": 28.6139,
+          "longitude": 77.209,
+          "google_maps_link": "https://www.google.com/maps?q=28.6139,77.209"
+        }
+      },
+      "has_exif": true
+    },
+    {
+      "file_info": {
+        "file_name": "vacation_photo.jpg",
+        "file_size_bytes": 8647,
+        "file_size_kb": 8.44,
+        "format": "JPEG",
+        "mode": "RGB",
+        "width": 800,
+        "height": 600,
+        "megapixels": 0.48
+      },
+      "exif": {
+        "ExifOffset": 184,
+        "Make": "Canon",
+        "Model": "Canon EOS R6",
+        "Software": "SimpleMetadataExtractor Demo Generator",
+        "Orientation": 1,
+        "XResolution": 72,
+        "YResolution": 72,
+        "DateTimeOriginal": "2026:03:15 10:24:31",
+        "LensModel": "Canon Standard Lens 24-70mm",
+        "ISOSpeedRatings": 200,
+        "ExposureTime": "1/500",
+        "FNumber": "f/4",
+        "GPSCoordinates": {
+          "latitude": 27.1751,
+          "longitude": 78.0421,
+          "google_maps_link": "https://www.google.com/maps?q=27.1751,78.0421"
+        }
+      },
+      "has_exif": true
+    }
+  ]
+}

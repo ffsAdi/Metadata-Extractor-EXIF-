@@ -1,0 +1,5 @@
+Pillow>=10.0.0
+
+# Only needed if you want to (re)generate the sample demo images
+# using tools/generate_samples.py — not required to run the extractor itself.
+piexif>=1.1.3
